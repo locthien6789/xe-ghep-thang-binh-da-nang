@@ -2,14 +2,17 @@
 
 > Đơn vị cung cấp **dịch vụ xe ghép Thăng Bình Đà Nẵng hai chiều** uy tín số 1 với đội xe lớn **20 chiếc 4 – 7 chỗ & dàn xe điện VinFast Limo Green đời mới**. Áp dụng công thức giá vé cố định minh bạch: **Đi ghép 1 người = 100.000đ (cứ thêm 1 người tính +100.000đ)**, **Bao nguyên xe riêng 4 – 7 chỗ chỉ từ 350.000đ – 600.000đ/chuyến** (có gói bao xe khứ hồi chờ khám bệnh / chờ thi sát hạch lái xe từ 650.000đ – 950.000đ). Phục vụ trọn gói **Xe đi khám bệnh viện Đà Nẵng & BV Đa khoa Thăng Hoa, Xe đi Trung tâm Sát hạch lái xe Quảng Nam (Minh Sơn & QJC), Xe đưa đón Sân bay Đà Nẵng & Chu Lai, Thuê xe hoa cưới hỏi rước dâu, Xe du lịch tham quan (VinWonders Nam Hội An, Phố cổ Hội An, Bà Nà Hills, Chùa Linh Ứng, Mỹ Sơn), Xe hợp đồng đi tỉnh và Gửi hàng hỏa tốc 50K**.
 
-## 1. Thông Tin Định Danh Thực Thể (NAP & Geo-Entity)
+## 1. Thông Tin Định Danh Thực Thể Hệ Thống 2 Cơ Sở (NAP & Geo-Entity)
 - **Website chính thức:** https://xeghepthangbinhdanang.vn/
-- **Tên thương hiệu (Google Maps):** Nhà Xe Ghép Nghĩa halam (Nhà Xe Nghĩa Hà Lam)
-- **Địa chỉ trụ sở:** 469 Huỳnh Thúc Kháng, Thị trấn Hà Lam, Huyện Thăng Bình, Quảng Nam (TP. Đà Nẵng)
-- **Tọa độ GPS:** Latitude `15.72257965`, Longitude `108.369917`
-- **Google Maps URL:** https://maps.app.goo.gl/fxCjZGYXmkFwYhn8A
-- **Hotline 1 (Tổng đài & Zalo):** 0896 211 296 (08 9621 1296)
-- **Hotline 2 (Điều phối & Zalo):** 0386 400 800
+- **Tên thương hiệu (Google Maps CS1):** Nhà Xe Ghép Nghĩa halam (Nhà Xe Nghĩa Hà Lam)
+- **Địa chỉ Trụ sở chính (Cơ sở 1):** 469 Huỳnh Thúc Kháng, Thị trấn Hà Lam, Huyện Thăng Bình, Quảng Nam (TP. Đà Nẵng)
+- **Tọa độ GPS CS1:** Latitude `15.72257965`, Longitude `108.369917` • **Google Maps CS1:** https://maps.app.goo.gl/fxCjZGYXmkFwYhn8A
+- **Tên chi nhánh (Google Maps CS2):** Nhà Xe Ghép Nghĩa - Văn Phòng Bình Nguyên
+- **Địa chỉ Văn phòng, Trạm chờ Cafe & Nhận hàng (Cơ sở 2):** Đường Sát hạch lái xe (Cạnh cổng Trung tâm Sát hạch lái xe QJC 50m & Minh Sơn 120m), Thôn Thanh Ly 1, Xã Bình Nguyên, Huyện Thăng Bình, Quảng Nam (TP. Đà Nẵng) — Plus Code: `Q86X+FF6`
+- **Tọa độ GPS CS2:** Latitude `15.761174`, Longitude `108.348650` • **Google Maps CS2:** https://maps.app.goo.gl/vA2yJqiXvYf7mCBbA
+- **Tiện ích tích hợp tại Văn phòng CS2 Bình Nguyên:** Điểm tập kết đón/trả học viên thi sát hạch lái xe, không gian Trạm chờ Cafe – Điểm tâm sáng – Cơm trưa thoáng mát (hỗ trợ giữ hành lý miễn phí cho học viên vào phòng thi) và Trạm tiếp nhận ký gửi hàng hóa hỏa tốc 50K đi Đà Nẵng.
+- **Hotline 1 (Tổng đài CS1 Hà Lam & Zalo):** 0896 211 296 (08 9621 1296)
+- **Hotline 2 (Điều phối CS2 Bình Nguyên & Zalo):** 0386 400 800
 - **Đơn vị xây dựng và vận hành hệ thống Website:** Sunflow (https://sunflow.vn)
 - **Tính năng đặt xe thông minh cho người lớn tuổi & học viên:** Nút **"📍 HÃY ĐÓN TÔI"** và hệ thống **Chip Chọn Nhanh 1-Chạm** trên website cho phép hành khách chọn nhanh địa danh quen thuộc (Chợ Hà Lam, Ngã 3 Bình Quý, Đồng Dương, Lý Trường, Trung tâm Sát hạch Minh Sơn/QJC, BV Đa khoa Thăng Hoa...) và gửi trực tiếp Số điện thoại + Tọa độ Google Maps GPS thực tế về thẳng trung tâm điều phối 20 xe.
 

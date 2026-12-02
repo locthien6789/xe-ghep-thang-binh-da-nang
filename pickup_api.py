@@ -115,6 +115,8 @@ def detect_traffic_source(referrer, utm_source=""):
         return "Quảng Cáo Google Ads (CPC)"
     if any(k in ref for k in ["chatgpt", "openai", "perplexity", "claude", "gemini", "copilot", "bing.com/chat"]):
         return "AI Search (ChatGPT / Gemini)"
+    if any(k in ref for k in ["maps.app.goo.gl", "google_maps", "maps.google", "google.com/maps"]):
+        return "Google Maps"
     if "google." in ref or "google" in str(utm_source or "").lower():
         if "maps" in ref:
             return "Google Maps"
