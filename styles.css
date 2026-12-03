@@ -175,7 +175,8 @@ img {
   color: var(--plate-yellow);
 }
 
-.brand-text h2 {
+.brand-text h2,
+.brand-text .brand-title {
   font-size: 1.18rem;
   font-weight: 800;
   color: var(--navy);
@@ -376,6 +377,7 @@ img {
   flex-shrink: 0;
 }
 
+.hero-feature-item h2,
 .hero-feature-item h3 {
   font-size: 0.92rem;
   font-weight: 700;

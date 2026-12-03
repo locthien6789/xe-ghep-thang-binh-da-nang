@@ -1,0 +1,107 @@
+:80 {
+    root * /usr/share/caddy
+    encode zstd gzip
+
+    @allow_tls {
+        path /.well-known/caddy-ask
+        query domain=hutamduyquang.vn domain=www.hutamduyquang.vn domain=xeghepthangbinhdanang.vn domain=www.xeghepthangbinhdanang.vn
+    }
+    handle @allow_tls {
+        respond "OK" 200
+    }
+
+    @deny_tls {
+        path /.well-known/caddy-ask
+    }
+    handle @deny_tls {
+        respond "Forbidden" 403
+    }
+
+    header {
+        Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"
+        X-Content-Type-Options "nosniff"
+        X-Frame-Options "SAMEORIGIN"
+        Referrer-Policy "strict-origin-when-cross-origin"
+        +Vary "Accept"
+        -Server
+    }
+
+    @images {
+        path /assets/* *.jpg *.jpeg *.png *.webp *.svg *.ico
+    }
+    header @images Cache-Control "public, max-age=31536000, immutable"
+
+    @code {
+        path *.css *.js
+    }
+    header @code Cache-Control "public, max-age=300, must-revalidate"
+
+    @llms_md {
+        path /llms.txt
+    }
+    header @llms_md Content-Type "text/markdown; charset=utf-8"
+
+    @dashboard {
+        path /dashboard.html
+    }
+    header @dashboard X-Robots-Tag "noindex, nofollow, noarchive"
+
+    @index_redirect {
+        path /index.html
+    }
+    redir @index_redirect / 301
+
+    @commune_redirects {
+        path /xe-ghep-ha-lam-da-nang.html /xe-ghep-binh-nguyen-da-nang.html /xe-ghep-binh-quy-da-nang.html /xe-ghep-dong-duong-da-nang.html /xe-ghep-binh-phu-da-nang.html /xe-ghep-binh-phuc-da-nang.html /xe-ghep-huong-an-moc-bai-da-nang.html /xe-ghep-binh-tu-da-nang.html /xe-ghep-binh-minh-da-nang.html
+    }
+    redir @commune_redirects https://xeghepthangbinhdanang.vn/ 301
+
+    @old_admin_redirect {
+        path /dieu-phoi.html
+    }
+    redir @old_admin_redirect /dashboard.html 301
+
+    handle /api/* {
+        reverse_proxy xeghepthangbinh_api:8080
+    }
+
+    @home_markdown {
+        path /
+        header Accept *text/markdown*
+        not header_regexp html_first Accept text/html[^,]*,.*text/markdown
+    }
+    handle @home_markdown {
+        header Content-Type "text/markdown; charset=utf-8"
+        rewrite * /llms.txt
+        file_server
+    }
+
+    handle {
+        try_files {path} {path}.html {path}/index.html
+        file_server
+    }
+
+    handle_errors {
+        @404 expression `{err.status_code} == 404`
+        handle @404 {
+            @md404 header Accept *text/markdown*
+            handle @md404 {
+                header Content-Type "text/markdown; charset=utf-8"
+                header +Vary "Accept"
+                respond "# 404 Not Found
+
+Đường dẫn bạn yêu cầu không tồn tại trên hệ thống **Nhà Xe Nghĩa Hà Lam (xeghepthangbinhdanang.vn)**.
+
+- Tài liệu hướng dẫn dành cho AI Agents: [llms.txt](https://xeghepthangbinhdanang.vn/llms.txt)
+- Sơ đồ trang web (Sitemap): [sitemap.xml](https://xeghepthangbinhdanang.vn/sitemap.xml)
+- Trang chủ đặt xe ghép 100K/người: [https://xeghepthangbinhdanang.vn/](https://xeghepthangbinhdanang.vn/)
+" 404
+            }
+            handle {
+                header +Vary "Accept"
+                rewrite * /404.html
+                file_server
+            }
+        }
+    }
+}
