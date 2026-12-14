@@ -74,10 +74,13 @@
         "name": "Nhà Xe Nghĩa Hà Lam",
         "legalName": "Nhà Xe Ghép & Dịch Vụ Du Lịch Nghĩa Hà Lam",
         "serviceType": "Xe ghép Thăng Bình Đà Nẵng",
-        "keywords": "xe ghép Thăng Bình Đà Nẵng, dịch vụ xe ghép Thăng Bình Đà Nẵng, xe ghép Hà Lam Đà Nẵng, tìm xe ghép về Thăng Bình Quảng Nam, xe đưa đón sân bay Đà Nẵng Thăng Bình, gửi hàng Thăng Bình Đà Nẵng",
+        "keywords": "xe ghép Thăng Bình Đà Nẵng, dịch vụ xe ghép Thăng Bình Đà Nẵng, xe ghép Hà Lam, xe ghép Hà Lam Đà Nẵng, xe ghép Bình Quý, xe ghép đi Đà Nẵng, xe ghép đi Thăng Bình, tìm xe đi Đà Nẵng, tìm xe ghép gần đây, tìm xe ghép về Thăng Bình Quảng Nam, xe đưa đón sân bay Đà Nẵng Thăng Bình, gửi hàng Thăng Bình Đà Nẵng",
         "knowsAbout": [
           "Xe ghép Thăng Bình Đà Nẵng",
           "Dịch vụ xe ghép Hà Lam Đà Nẵng",
+          "Xe ghép Bình Quý Thăng Bình Đà Nẵng",
+          "Xe ghép đi Đà Nẵng và xe ghép đi Thăng Bình",
+          "Tìm xe ghép gần đây đón tận nơi theo định vị GPS",
           "Tìm xe ghép về Thăng Bình Quảng Nam",
           "Xe đưa đón sân bay Đà Nẵng Thăng Bình",
           "Xe đi Trung tâm Sát hạch lái xe Minh Sơn và QJC Thăng Bình",
@@ -87,6 +90,7 @@
         "alternateName": [
           "Dịch Vụ Xe Ghép Thăng Bình Đà Nẵng",
           "Xe Ghép Hà Lam Đà Nẵng",
+          "Xe Ghép Bình Quý Thăng Bình",
           "Tìm Xe Ghép Về Thăng Bình Quảng Nam",
           "Xe Ghép Đà Nẵng Về Thăng Bình Quảng Nam",
           "Nhà Xe Ghép Nghĩa Hà Lam",
@@ -180,6 +184,15 @@
           ],
           "opens": "05:00",
           "closes": "18:00"
+        },
+        "serviceArea": {
+          "@type": "GeoCircle",
+          "geoMidpoint": {
+            "@type": "GeoCoordinates",
+            "latitude": 15.88,
+            "longitude": 108.29
+          },
+          "geoRadius": "55000"
         },
         "areaServed": [
           {"@type": "Place", "name": "Thị trấn Hà Lam, Xã Thăng Bình, Quảng Nam - Đà Nẵng"},
@@ -363,6 +376,14 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Khi cần tìm xe ghép về Thăng Bình Quảng Nam (từ Sân bay Đà Nẵng, Ga tàu, Bệnh viện Đa khoa, BV Ung Bướu hoặc các quận Hải Châu, Thanh Khê, Cẩm Lệ, Sơn Trà, Ngũ Hành Sơn, Liên Chiểu về Thị trấn Hà Lam và các xã huyện Thăng Bình), quý khách chỉ cần gọi hotline 0896.211.296 - 0386.400.800 hoặc bấm nút 'HÃY ĐÓN TÔI' trên website xeghepthangbinhdanang.vn. Đầu xe trực chiến sẵn tại Đà Nẵng sẽ đón tận nơi sau 15 phút với giá vé xe ghép cố định 100.000đ/1 người (bao nguyên xe 4-7 chỗ từ 350.000đ - 600.000đ)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Đang cần tìm xe ghép gần đây (tại Hà Lam, Bình Quý, Thăng Bình hoặc đi Đà Nẵng) thì bấm đặt xe bao lâu tài xế tới đón?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Khi cần tìm xe ghép gần đây (dù quý khách đang ở Thị trấn Hà Lam, Ngã 3 Bình Quý, Bình Nguyên, Bình Phú, Đồng Dương cần tìm xe đi Đà Nẵng / đặt xe ghép đi Đà Nẵng hay đang ở các quận Đà Nẵng cần đặt xe ghép đi Thăng Bình), chỉ cần bấm nút 'HÃY ĐÓN TÔI' gửi định vị GPS trên website xeghepthangbinhdanang.vn hoặc gọi 0896.211.296 - 0386.400.800. Hệ thống điều phối 20 xe từ 2 trạm trực chiến sẽ điều đầu xe gần nhất tới đón sau 5 - 10 phút tại khu vực Hà Lam & Sát hạch Bình Nguyên, và 10 - 15 phút tại xã Bình Quý, các xã lân cận hoặc nội thành Đà Nẵng với giá vé cố định 100.000đ/1 người."
             }
           }
         ]
@@ -925,7 +946,7 @@
 
       <!-- Visual 2-End Route Connector -->
       <div class="route-visualizer">
-        <div class="route-hub-box">
+        <div class="route-hub-box" id="xe-ghep-di-da-nang">
           <h3 class="hub-title">🏡 Điểm Đón/Trả Tại Huyện Thăng Bình</h3>
           <p class="hub-subtitle">Trụ sở chính: 469 Huỳnh Thúc Kháng, TT. Hà Lam (Có mặt sau 15 phút gọi)</p>
           <div class="location-badges">
@@ -943,7 +964,7 @@
             <span class="loc-badge">📍 Xã Bình Minh (VinWonders)</span>
           </div>
           <p style="font-size: 0.85rem; color: var(--slate);">
-            💡 <strong>Đón tận ngõ các xã lân cận:</strong> Hỗ trợ đón/trả khách, bao xe gia đình và nhận gửi hàng tại tất cả các xã thuộc huyện Thăng Bình (Bình Triều, Bình Đào, Bình Dương, Bình Lãnh, Bình Trị...).
+            💡 <strong>Cần tìm xe đi Đà Nẵng đón tận ngõ (100K/người):</strong> Bà con tại Hà Lam, Bình Quý, Bình Nguyên, Bình Phú, Đồng Dương và các xã lân cận (Bình Triều, Bình Đào, Bình Dương, Bình Lãnh, Bình Trị...) cần đặt <strong>xe ghép đi Đà Nẵng</strong>, bao xe gia đình hoặc gửi hàng 50K chỉ cần gọi trước 10–15 phút là có xe tới tận nhà.
           </p>
         </div>
 
@@ -955,7 +976,7 @@
           <span style="font-size: 0.8rem; font-weight: 700; color: var(--primary-dark);">05h00 – 18h00 Hàng Ngày</span>
         </div>
 
-        <div class="route-hub-box danang-hub">
+        <div class="route-hub-box danang-hub" id="xe-ghep-di-thang-binh">
           <h3 class="hub-title">🏙️ Điểm Trả/Đón Tại Đà Nẵng &amp; Đi Tỉnh</h3>
           <p class="hub-subtitle">Trả tận sảnh bệnh viện, sân bay, điểm du lịch và tận số nhà các quận</p>
           <div class="location-badges">
@@ -970,19 +991,19 @@
             <span class="loc-badge">🛣️ Tam Kỳ / Quảng Ngãi / Huế</span>
           </div>
           <p style="font-size: 0.85rem; color: var(--slate);">
-            💡 <strong>Cần tìm xe ghép về Thăng Bình Quảng Nam (Đón chiều về nhanh chóng):</strong> Bà con khám bệnh, xuống Sân bay, Ga tàu hoặc công tác tại Đà Nẵng xong cần <strong>tìm xe ghép từ Đà Nẵng về Thăng Bình Quảng Nam</strong> (về tận nhà tại TT. Hà Lam, Bình Quý, Bình Nguyên, Bình Phú, Bình Định, Bình Phục, Bình Tú, Bình Minh) chỉ cần gọi <strong>0896.211.296</strong> trước 15–20 phút để đầu xe trực sẵn tại Đà Nẵng đón ngay!
+            💡 <strong>Đặt xe ghép đi Thăng Bình / Tìm xe ghép về Thăng Bình Quảng Nam:</strong> Bà con khám bệnh, xuống Sân bay, Ga tàu hoặc công tác tại Đà Nẵng xong cần <strong>xe ghép đi Thăng Bình</strong> hay <strong>tìm xe ghép từ Đà Nẵng về Thăng Bình Quảng Nam</strong> (về tận nhà tại TT. Hà Lam, Bình Quý, Bình Nguyên, Bình Phú, Bình Định, Bình Phục, Bình Tú, Bình Minh) chỉ cần gọi <strong>0896.211.296</strong> trước 15 phút để đầu xe trực sẵn tại Đà Nẵng đón ngay!
           </p>
         </div>
       </div>
 
       <!-- Hyper-Local 10 Bi-Directional Route Cards (100% On-Page Authority Mega-Hub) -->
       <div class="commune-grid">
-        <article class="commune-card">
+        <article class="commune-card" id="xe-ghep-ha-lam">
           <div class="commune-card-top">
             <h3>1. Xe Ghép Thị Trấn Hà Lam ↔ Đà Nẵng</h3>
             <span class="price-chip chip-100k">100K / Người</span>
           </div>
-          <p>Trụ sở chính 469 Huỳnh Thúc Kháng. Đón tận nơi tại <strong>Chợ Hà Lam, Ngã 3 Cây Cốc, đường Tiểu La, Nguyễn Duy Hiệu</strong> đi thẳng Đà Nẵng, Sân bay, Bệnh viện. Thêm người +100K, bao xe từ 350K.</p>
+          <p>Trụ sở chính <strong>Nhà Xe Nghĩa Hà Lam (469 Huỳnh Thúc Kháng)</strong>. Dịch vụ <strong>xe ghép Hà Lam</strong> đón tận nơi tại <strong>Chợ Hà Lam, Ngã 3 Cây Cốc, đường Tiểu La, Nguyễn Duy Hiệu</strong> — <strong>xe ghép đi Đà Nẵng</strong>, Sân bay, Bệnh viện (100K/người, bao xe từ 350K).</p>
           <div class="commune-meta">
             <span>⏱️ Có xe sau 5 – 10 phút</span>
             <a href="tel:0896211296">Gọi 0896.211.296 →</a>
@@ -1013,12 +1034,12 @@
           </div>
         </article>
 
-        <article class="commune-card">
+        <article class="commune-card" id="xe-ghep-binh-quy">
           <div class="commune-card-top">
-            <h3>4. Xe Ghép Bình Quý &amp; Quý Mỹ</h3>
+            <h3>4. Xe Ghép Bình Quý (Thăng Bình) ↔ Đà Nẵng</h3>
             <span class="price-chip chip-100k">100K / Người</span>
           </div>
-          <p>Chuyên tuyến đón trả tại <strong>Ngã 3 Bình Quý, Chợ Quý Hương, thôn Quý Mỹ, Quý Thạnh, Quý Xuân</strong> dọc trục ĐT611 – QL1A đi thẳng trung tâm Đà Nẵng. Nhận hợp đồng cưới hỏi, du lịch.</p>
+          <p>Dịch vụ <strong>xe ghép Bình Quý</strong> của <strong>Nhà Xe Nghĩa Hà Lam (0896.211.296 – 0386.400.800)</strong> đón trả tận nhà tại <strong>Ngã 3 Bình Quý, Chợ Quý Hương, thôn Quý Mỹ, Quý Thạnh, Quý Xuân (xã Bình Quý, huyện Thăng Bình, Quảng Nam)</strong> dọc ĐT611 – QL1A đi thẳng trung tâm Đà Nẵng (cự ly 45km, vé cố định 100K/người, bao xe từ 350K).</p>
           <div class="commune-meta">
             <span>⏱️ Đón tận nơi 10 – 15 phút</span>
             <a href="tel:0896211296">Gọi 0896.211.296 →</a>
@@ -1377,6 +1398,16 @@
             Khi cần <strong>tìm xe ghép về Thăng Bình Quảng Nam</strong> (đón từ Sân bay Đà Nẵng, Ga tàu, Bệnh viện Đa khoa, BV Ung Bướu hoặc các quận Hải Châu, Thanh Khê, Cẩm Lệ, Sơn Trà, Ngũ Hành Sơn, Liên Chiểu về lại Thị trấn Hà Lam và các xã thuộc huyện Thăng Bình), quý khách chỉ cần bấm nút <strong>📍 HÃY ĐÓN TÔI</strong> trên website hoặc gọi <strong>0896.211.296 – 0386.400.800</strong>. Đội xe 20 chiếc luôn có các đầu xe trực chiến sẵn tại Đà Nẵng để đón tận nơi chỉ sau 15 phút với giá vé cố định <strong>100.000đ/1 người</strong> (hoặc bao nguyên xe riêng 4–7 chỗ từ <strong>350.000đ – 600.000đ</strong>).
           </div>
         </div>
+
+        <div class="faq-item" id="tim-xe-ghep-gan-day">
+          <button type="button" class="faq-question">
+            <span>7. Đang cần tìm xe ghép gần đây (tại Hà Lam, Bình Quý, Thăng Bình hoặc đi Đà Nẵng) thì bấm đặt xe bao lâu tài xế tới đón?</span>
+            <span class="faq-toggle-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            Khi cần <strong>tìm xe ghép gần đây</strong> (dù quý khách đang ở Thị trấn Hà Lam, Ngã 3 Bình Quý, Bình Nguyên, Bình Phú, Đồng Dương cần <strong>tìm xe đi Đà Nẵng</strong> / đặt <strong>xe ghép đi Đà Nẵng</strong>, hay đang ở nội thành Đà Nẵng cần đặt <strong>xe ghép đi Thăng Bình</strong>), chỉ cần bấm nút <strong>📍 HÃY ĐÓN TÔI</strong> gửi tọa độ GPS hoặc gọi <strong>0896.211.296 – 0386.400.800</strong>. Hệ thống điều phối 20 xe từ 2 trạm trực chiến sẽ điều xe ghép gần nhất tới đón sau <strong>5 – 10 phút</strong> (khu vực <strong>xe ghép Hà Lam</strong> &amp; Sát hạch Bình Nguyên) và <strong>10 – 15 phút</strong> (khu vực <strong>xe ghép Bình Quý</strong>, các xã lân cận và trung tâm Đà Nẵng) với giá vé cố định <strong>100.000đ/1 người</strong>.
+          </div>
+        </div>
       </div>
 
       <!-- Customer Testimonials -->
@@ -1431,7 +1462,7 @@
           <span class="section-tag">Thông Tin Liên Hệ &amp; Định Vị</span>
           <h3>Nhà Xe Ghép &amp; Dịch Vụ Du Lịch Nghĩa Hà Lam</h3>
           <p style="font-size: 0.92rem; color: var(--slate); margin-bottom: 18px;">
-            Cần tìm <strong>xe ghép gần đây (100K/người)</strong>, <strong>bao xe riêng (350K–600K)</strong>, hay <strong>thuê xe cưới hỏi, du lịch, đi tỉnh</strong>? Liên hệ ngay để có xe đón tận nhà sau 15 phút!
+            Đang cần <strong>tìm xe ghép gần đây</strong>, đặt <strong>xe ghép Hà Lam</strong>, <strong>xe ghép Bình Quý</strong>, <strong>xe ghép đi Đà Nẵng</strong> &amp; <strong>xe ghép đi Thăng Bình (100K/người)</strong> hay <strong>bao xe riêng (350K–600K)</strong>? Liên hệ ngay 2 văn phòng để có xe đón tận nhà sau 10–15 phút!
           </p>
 
           <ul class="nap-list">
@@ -1556,7 +1587,7 @@
             <h4>Tuyến Vận Chuyển Chính</h4>
             <ul>
               <li>• Dịch vụ xe ghép Thăng Bình Đà Nẵng — Xe ghép Thăng Bình Đà Nẵng 100K/ghế</li>
-              <li>• Tìm xe ghép về Thăng Bình Quảng Nam — Xe ghép Đà Nẵng về Thăng Bình 100K</li>
+              <li>• Tìm xe ghép gần đây • Xe ghép đi Đà Nẵng &amp; Xe ghép đi Thăng Bình (Tìm xe ghép về Thăng Bình Quảng Nam 100K)</li>
               <li>• Xe tiện chuyến Thăng Bình Đà Nẵng &amp; Xe quay đầu Đà Nẵng về Thăng Bình</li>
               <li>• Bao xe Thăng Bình Đà Nẵng 350K – 600K (4–7 chỗ riêng tư)</li>
               <li>• Nhà xe ghép Nghĩa Hà Lam (xeghepthangbinhdanang.vn)</li>
@@ -1565,7 +1596,7 @@
           <div class="drawer-col">
             <h4>Điểm Đón Trả Tại Các Xã</h4>
             <ul>
-              <li>• Xe ghép Hà Lam Đà Nẵng &amp; Xe ghép Ngã 3 Bình Quý – Quý Mỹ Đà Nẵng</li>
+              <li>• Xe ghép Hà Lam Đà Nẵng &amp; Xe ghép Bình Quý (Ngã 3 Bình Quý – Quý Mỹ, xã Bình Quý, Thăng Bình) đi Đà Nẵng</li>
               <li>• Xe ghép Đồng Dương – Bình Định – Cầu Ông Triệu &amp; Xe ghép Bình Phú – Lý Trường – Hà Châu</li>
               <li>• Xe ghép Bình Nguyên – Bệnh viện Thăng Hoa &amp; Xe ghép Bình Phục – Bình Tú – Bình Minh</li>
               <li>• Xe ghép Hương An – Mộc Bài Đà Nẵng (Dọc trục Quốc lộ 1A)</li>
