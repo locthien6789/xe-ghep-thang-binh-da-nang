@@ -111,6 +111,11 @@ def detect_traffic_source(referrer, utm_source=""):
     ref = (str(referrer or "") + " " + str(utm_source or "")).lower()
     if not ref.strip():
         return "Trực tiếp / Lưu trang"
+    if any(k in ref for k in ["facebook_ads", "fb_ads", "meta_ads", "ig_ads"]) or (
+        any(f in ref for f in ["facebook", "fb.", "fbclid", "messenger"])
+        and any(m in ref for m in ["utm_medium=cpc", "utm_medium=paid", "paid_social"])
+    ):
+        return "Quảng Cáo Facebook Ads (CPC)"
     if any(k in ref for k in ["gclid", "gad_source", "googleadservices", "doubleclick.net", "googlesyndication", "utm_medium=cpc", "google_ads", "adwords"]):
         return "Quảng Cáo Google Ads (CPC)"
     if any(k in ref for k in ["chatgpt", "openai", "perplexity", "claude", "gemini", "copilot", "bing.com/chat"]):

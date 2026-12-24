@@ -596,6 +596,8 @@ document.addEventListener('DOMContentLoaded', () => {
     if (trafficSourcesGrid) {
       const defaultSources = {
         'Google Tìm Kiếm (SEO)': sourcesCount['Google Tìm Kiếm (SEO)'] || 0,
+        'Quảng Cáo Facebook Ads (CPC)': sourcesCount['Quảng Cáo Facebook Ads (CPC)'] || 0,
+        Facebook: sourcesCount['Facebook'] || 0,
         'Quảng Cáo Google Ads (CPC)': sourcesCount['Quảng Cáo Google Ads (CPC)'] || 0,
         'AI Search (ChatGPT / Gemini)': sourcesCount['AI Search (ChatGPT / Gemini)'] || 0,
         Zalo: sourcesCount['Zalo'] || 0,
